@@ -2,7 +2,8 @@ package ru.uniprint;
 
 public enum PrintType {
     BW(5),
-    COLOR(15);
+    COLOR(15),
+    WIDE(50);
 
     private final int ratePerPage;
 
